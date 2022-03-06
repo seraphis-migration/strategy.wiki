@@ -2,7 +2,7 @@
 
 ## What Is It
 
-The *GUI* wallet is one of two "official" Monero wallets, i.e. wallets that are developed as integral part of the Monero project. Its GitHub is [here](https://github.com/monero-project/monero-gui) with a [list of releases](https://github.com/monero-project/monero-gui/releases). It's also offered for download from [getmonero.org](https://www.getmonero.org/downloads/#gui).
+The *GUI wallet* is one of two "official" Monero wallets, i.e. wallets that are developed as integral part of the Monero project. Its GitHub is [here](https://github.com/monero-project/monero-gui) with a [list of releases](https://github.com/monero-project/monero-gui/releases). It's also offered for download from [getmonero.org](https://www.getmonero.org/downloads/#gui).
 
 ## Architecture
 
