@@ -1,5 +1,3 @@
-# Monerujo
-
 ## What Is It
 
 *Monerujo* is one of the most prominent Monero smartphone wallets. Its website is [here](https://www.monerujo.io/), its GitHub [here](https://github.com/m2049r/xmrwallet) with a [list of releases](https://github.com/m2049r/xmrwallet/releases). They also have their dedicated [subreddit](https://www.reddit.com/r/Monerujo/). It's available for download on the Play Store [here](https://play.google.com/store/apps/details?id=com.m2049r.xmrwallet&hl=en&gl=US).
