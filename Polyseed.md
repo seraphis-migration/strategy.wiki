@@ -1,5 +1,3 @@
-# Polyseed
-
 ## What Is It
 
 *Polyseed* is a new system for Monero seeds, i.e. a way to encode the bits of the spend private key using everyday words in various languages.
