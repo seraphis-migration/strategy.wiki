@@ -1,0 +1,3 @@
+[WooKey](https://wallet.wookey.io/#/) is a non-custodial Monero wallet for iOS and [Android](https://play.google.com/store/apps/details?id=io.wookey.wallet.monero). It's [open source](https://github.com/WooKeyWallet).
+
+There seem to be based in China. Not much activity is visible lately, as seen e.g. on [their Facebook profile](https://www.facebook.com/WooKeyWalletOfficialChannel) or [their Twitter profile](https://twitter.com/WooKeyWallet).
