@@ -1,0 +1,1 @@
+*Shruum* is a hardened fork of [Monerujo](Monerujo) that removes quite a number of features that while being convenient may be seen as problematic by privacy-concious users. [Source code](https://git.mayumi.one/mayumi/shruum), [announcement of v1.2.0](https://www.reddit.com/r/Monero/comments/uveju6/shruum_v120_released_a_hardened_fork_of_monerujo/) on Reddit.
