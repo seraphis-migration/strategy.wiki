@@ -2,40 +2,42 @@ This is an attempt to make a list that contains **every** non-custodial wallet a
 
 Not included are apps that are not "true" Monero wallets because they merely manage XMR contained in some "account" and thus are custodial. Such apps will probably be able to continue to work with Monero without fundamental changes and only have to deal with relatively unimportant things like differences in address format. They are "uninteresting" here.
 
-[Cake Wallet](Cake-Wallet)
+Please don't read too much into the order of the apps here!
 
-[Coinomi](Coinomi)
+[Monero CLI Wallet](Monero-CLI-Wallet) Monero project desktop reference wallet
 
-[Edge](Edge)
+[Monero GUI Wallet](Monero-GUI-Wallet) Monero project GUI reference wallet
 
-[Exa Wallet](Exa-Wallet)
+[Feather](Feather) alternative desktop GUI wallet
 
-[Exodus](Exodus)
+[MyMonero](MyMonero) longest-running alternative wallet for desktop, smartphone, web
 
-[Feather](Feather)
+[Monerujo](Monerujo) smartphone wallet
 
-[Guarda](Guarda)
+[Cake Wallet](Cake-Wallet) smartphone wallet
 
-[Monero CLI Wallet](Monero-CLI-Wallet)
+[Shruum](Shruum) smartphone wallet
 
-[Monero GUI Wallet](Monero-GUI-Wallet)
+[Exa Wallet](Exa-Wallet) smartphone wallet
 
-[Monerujo](Monerujo)
+[WooKey](WooKey) smartphone wallet
 
-[MyMonero](MyMonero)
+[RINO](RINO) web wallet
 
-[NOW Wallet](NOW-Wallet)
+[XMRWallet](XMRWallet) web wallet
 
-[RINO](RINO)
+[TechWallet](TechWallet) specialized non-mainnet web wallet
 
-[Shruum](Shruum)
+[Coinomi](Coinomi) multicoin wallet for desktop and smartphone
 
-[TechWallet](TechWallet)
+[Edge](Edge) multicoin wallet for smartphone
 
-[Trustee](Trustee)
+[Exodus](Exodus) multicoin wallet for desktop and smartphone
 
-[WooKey](WooKey)
+[Guarda](Guarda) multicoin wallet for web and smartphone
 
-[XMRWallet](XMRWallet)
+[NOW Wallet](NOW-Wallet) multicoin wallet for smartphone
 
-[Zelcore](Zelcore)
+[Trustee](Trustee) multicoin wallet for smartphone
+
+[Zelcore](Zelcore) multicoin wallet for desktop and smartphone
