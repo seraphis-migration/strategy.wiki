@@ -2,3 +2,40 @@ This is an attempt to make a list that contains **every** non-custodial wallet a
 
 Not included are apps that are not "true" Monero wallets because they merely manage XMR contained in some "account" and thus are custodial. Such apps will probably be able to continue to work with Monero without fundamental changes and only have to deal with relatively unimportant things like differences in address format. They are "uninteresting" here.
 
+[Cake Wallet](Cake-Wallet)
+
+[Coinomi](Coinomi)
+
+[Edge](Edge)
+
+[Exa Wallet](Exa-Wallet)
+
+[Exodus](Exodus)
+
+[Feather](Feather)
+
+[Guarda](Guarda)
+
+[Monero CLI Wallet](Monero-CLI-Wallet)
+
+[Monero GUI Wallet](Monero-GUI-Wallet)
+
+[Monerujo](Monerujo)
+
+[MyMonero](MyMonero)
+
+[NOW Wallet](NOW-Wallet)
+
+[RINO](RINO)
+
+[Shruum](Shruum)
+
+[TechWallet](TechWallet)
+
+[Trustee](Trustee)
+
+[WooKey](WooKey)
+
+[XMRWallet](XMRWallet)
+
+[Zelcore](Zelcore)
