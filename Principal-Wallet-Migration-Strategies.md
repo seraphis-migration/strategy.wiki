@@ -1,4 +1,4 @@
-This is a copy of a text that @rbrunner7 discussed with a number of Monero wallet devs during February and March 2022. The original is [here](https://rbrunner7.github.io/seraphis_wallet).
+This is a copy of a text that @rbrunner7 discussed with a number of Monero wallet devs during February and March 2022. The original is [here](https://rbrunner7.github.io/seraphis_wallet). The situation has changed considerably in the half year that passed as it turned out that work on the Seraphis function library took so long that UkoeHB did not implement a wallet proper: There is no *seraphis_wallet code from UkoeHB* as shown in the graphic. There still seem to be 3 principal wallet migration strategies however, more or less as described.
 
 ## Wallet APIs, Seraphis and Jamtis
 
@@ -18,6 +18,7 @@ Note that I don't talk here about the implementation, about `wallet2.cpp`. That 
 
 When thinking about Monero's future wallet API on a high level of abstraction I was able to come up with only 3 general approaches that I tried to illustrate on the following graphic:
 
+![seraphis_wallet](https://user-images.githubusercontent.com/10373537/181268005-79981196-14ca-4e1d-8bfe-a963b85c8a00.png)
 
 I will now give some key info about each of those approaches, their probable advantages, and possible disadvantages.
 
