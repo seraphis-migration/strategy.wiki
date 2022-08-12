@@ -1,8 +1,4 @@
-## What Is It
-
 *MyMonero* is probably the oldest third-party Monero wallet. It's available in a large number of different versions, see below. Its website is [here](https://mymonero.com/), its collection of GitHub repositories [here](https://github.com/mymonero), its dedicated subreddit [here](https://www.reddit.com/r/MyMonero/).
-
-## Architecture
 
 Unlike most other Monero wallets MyMonero apps do not scan the Monero blockchain themselves by fetching blocks directly from Monero daemons using the Monero core `wallet2` class, but they work together with a special backend that does the scanning for them, using the view private key.
 
