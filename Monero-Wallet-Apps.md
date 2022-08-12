@@ -4,9 +4,9 @@ Not included are apps that are not "true" Monero wallets because they merely man
 
 Please don't read too much into the order of the apps here!
 
-[Monero CLI Wallet](Monero-CLI-Wallet) Monero project desktop reference wallet
+[Monero CLI Wallet](Monero-CLI-Wallet) Monero project CLI desktop reference wallet
 
-[Monero GUI Wallet](Monero-GUI-Wallet) Monero project GUI reference wallet
+[Monero GUI Wallet](Monero-GUI-Wallet) Monero project GUI desktop reference wallet
 
 [Feather](Feather) alternative desktop GUI wallet
 
