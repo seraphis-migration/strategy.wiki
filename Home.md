@@ -16,5 +16,5 @@ Current available info:
 
 [Woodser's API Specification](Woodser's-API-Specification) Info about an alternative wallet API designed and implemented by @woodser
 
-[Oxen Wallet 3](Oxen-Wallet-3) Info about a wallet rewrite at a Monero code fork
+[Oxen Wallet 3](Oxen-Wallet3) Info about a wallet rewrite at a Monero code fork
 
