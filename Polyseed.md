@@ -6,7 +6,7 @@ It was developed by @tevador ([GitHub](https://github.com/tevador)). The code re
 
 Key differences compared with the current 25 word Monero seeds are a shorter length of only 16 words and the encoding of the so-called *wallet birthday*, the time the seed / wallet was created. This eliminates what is arguably the biggest single problem when people restore Monero wallets from seed, failing to enter a suitable restore height which results in a wallet that does not show all transactions.
 
-No Monero wallet currently implements this system; Feather implemented 14 word seeds based on the PoC.
+Feather Wallet is so far the only wallet that implements Polyseed, since August 2022, as described [here](https://docs.featherwallet.org/guides/seed-scheme). Earlier versions implemented 14 word seeds based on the PoC.
 
 ## Relation to Seraphis
 
