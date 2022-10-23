@@ -16,6 +16,8 @@ Please don't read too much into the order of the apps here!
 
 [Cake Wallet](Cake-Wallet) smartphone wallet
 
+[Stack Wallet](Stack-Wallet) multicoin smartphone wallet 
+
 [Shruum](Shruum) smartphone wallet
 
 [Exa Wallet](Exa-Wallet) smartphone wallet
