@@ -7,3 +7,5 @@ Not all Monero wallet apps support accounts to the same degree; some, especially
 Subaddresses "know" by the use of so-called *indexes* which account they belong to. If you use accounts for a wallet and restore it from seed, the accounts will get restored together with the subaddresses they contain, although any labels that you used for any of those objects won't.
 
 On the one hand you need considerable "infrastructure" in the form of commands in the user interface of a wallet app to support accounts, and code in `wallet2` that cares about accounts and e.g. does the necessary filtering by account when selecting outputs for transactions to build. On the other hand you get the advantage of a single seed versus multiple seeds if you had separate wallets instead of a single one with accounts. And, maybe even more importantly, you have to sync only once instead of many times for separate wallets.
+
+You can find some additional info about subaddresses and accounts in [this Monero Documentation article](https://monerodocs.org/public-address/subaddress/).
