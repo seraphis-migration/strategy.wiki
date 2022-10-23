@@ -8,8 +8,6 @@ Current available info:
 
 [Principal Wallet Migration Strategies](Principal-Wallet-Migration-Strategies) @rbrunner7 's early musings about possible migration strategies
 
-[Monero Wallet Apps](Monero-Wallet-Apps) a complete list of all non-custodial wallets that support Monero
-
 [Monero RPC Interface](Monero-RPC-Interface)
 
 [Polyseed](Polyseed) Info about a proposed new seed scheme for Monero
