@@ -1,0 +1,3 @@
+*MyNero* is a non-custodial open-source Monero wallet for Android still under development; [website](https://mynero.net/), [announcement](https://old.reddit.com/r/Monero/comments/y488c6/mynero_wallet_030_is_now_available_android_monero/) of the latest test version on Reddit, [same](https://twitter.com/pokkst/status/1581060460941815808) on Twitter.
+
+It's a fork of [Monerujo](Monerujo) as their [GitHub repository](https://github.com/pokkst/monero-wallet) shows. The main functional improvement so far seems to be *coin control* where you can specify exactly which outputs a transaction is supposed to spend, probably a first among smartphone wallets.
