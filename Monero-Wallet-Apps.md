@@ -18,6 +18,8 @@ Please don't read too much into the order of the apps here!
 
 [Stack Wallet](Stack-Wallet) multicoin smartphone wallet 
 
+[MyNero](MyNero) smartphone wallet
+
 [Shruum](Shruum) smartphone wallet
 
 [Exa Wallet](Exa-Wallet) smartphone wallet
