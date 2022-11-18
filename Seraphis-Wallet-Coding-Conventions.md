@@ -13,3 +13,9 @@ Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/1
 In the existing Monero codebase the "thing" that uniquely identifies a transaction is sometimes called *id*, sometimes *hash*. It seems a good idea to standardize on one term. *id* was favored in a discussion.
 
 Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/14), discussed and decided in [workgroup meeting \#1](https://github.com/monero-project/meta/issues/751)
+
+### Avoid the term *transfer*
+
+`wallet2` and other parts of the Monero codebase now use the term *transfer*, but it's used in relation to both transactions and enotes which easily leads to confusion. This convention is important mostly when naming types and variables; method names are probably less critical.
+
+Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/18), discussed and decided in [workgroup meeting \#1](https://github.com/monero-project/meta/issues/751)
