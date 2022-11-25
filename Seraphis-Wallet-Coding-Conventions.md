@@ -19,3 +19,15 @@ Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/1
 `wallet2` and other parts of the Monero codebase now use the term *transfer*, but it's used in relation to both transactions and enotes which easily leads to confusion. This convention is important mostly when naming types and variables; method names are probably less critical.
 
 Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/18), discussed and decided in [workgroup meeting \#1](https://github.com/monero-project/meta/issues/751)
+
+### Use camel case instead of snake case for type names
+
+As an exception from naming almost everything using snake case, use camel case for types (`struct`, `class`, enums and their identifiers). So it's e.g. `SpInputProposal` instead of `sp_input_proposal`, or `SpMembershipProofV1` instead of `sp_membership_proof_v1`. We continue this style of naming used in the Seraphis library.
+
+Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/13), discussed and decided in [workgroup meeting \#2](https://github.com/monero-project/meta/issues/756)
+
+### Indent 4 blanks per level
+
+We continue the use of 4 blanks to indent code one level in the Seraphis library. Using only 2 blanks as used in many existing Monero C++ source files is considered not optimal, and neither are the 8 blanks per level used in the Linux source code.
+
+Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/36), discussed and decided in [workgroup meeting \#2](https://github.com/monero-project/meta/issues/756)
