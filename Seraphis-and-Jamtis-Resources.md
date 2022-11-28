@@ -1,4 +1,6 @@
-*seraphis_lib* branch of the forked Monero core repository where Seraphis "inventor" @UkoeHB currently develops the code for the Seraphis library: https://github.com/UkoeHB/monero/tree/seraphis_lib  (library code is in [this folder](https://github.com/UkoeHB/monero/tree/seraphis_lib/src/seraphis))
+3-hour video of a Seraphis library code walkthrough by the library's author and Seraphis "inventor" @UkoeHB: https://www.youtube.com/watch?v=aAvSpfll9z4
+
+*seraphis_lib* branch of the forked Monero core repository where he currently develops the code for that Seraphis library: https://github.com/UkoeHB/monero/tree/seraphis_lib  (library code is in [this folder](https://github.com/UkoeHB/monero/tree/seraphis_lib/src/seraphis))
 
 Repository with a draft "paper" describing Seraphis, also by UkoeHB: https://github.com/UkoeHB/Seraphis
 
