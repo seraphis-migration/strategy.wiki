@@ -6,7 +6,7 @@ If this happens the result will be **two** networks with two blockchains and two
 
 With previous Monero hardforks this did not happen because the overwhelming majority of users decided to switch to the new software to be part of the new network. While there is no guarantee this will play out the same way with the Seraphis hardfork, a split looks unlikely if the Monero dev team manages to keep delivering solid software and to execute the hardfork without disruptions.
 
-**More Info**
+### More Info
 
 A recent example for a contested hardfork was Ethereum's switch from PoW to PoS with a hardfork. The "people left behind" continue to run "old" Ethereum which got renamed to [EthereumPoW](https://coinmarketcap.com/currencies/ethereum-pow/).
 
