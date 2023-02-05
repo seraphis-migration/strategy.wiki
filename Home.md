@@ -4,6 +4,8 @@ Current available info:
 
 [Seraphis and Jamtis Resources](Seraphis-and-Jamtis-Resources)
 
+[Seraphis and Jamtis FAQ](Seraphis-and-Jamtis-FAQ)
+
 [Seraphis Wallet Coding Conventions](Seraphis-Wallet-Coding-Conventions)
 
 [Monero Wallet Apps](Monero-Wallet-Apps) a complete list of all non-custodial wallets that support Monero
