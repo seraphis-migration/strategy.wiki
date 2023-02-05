@@ -42,6 +42,8 @@ Please don't read too much into the order of the apps here!
 
 [NOW Wallet](NOW-Wallet) multicoin wallet for smartphone
 
+[Coin Wallet](Coin-Wallet) multicoin wallet for desktop, smartphone and web
+
 [Trustee](Trustee) multicoin wallet for smartphone
 
 [Zelcore](Zelcore) multicoin wallet for desktop and smartphone
