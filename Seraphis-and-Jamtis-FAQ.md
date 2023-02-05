@@ -1,5 +1,7 @@
 ### General
 
+[What are Seraphis and Jamtis?](https://github.com/seraphis-migration/strategy/wiki/FAQ:-What-are-Seraphis-and-Jamtis%3F)
+
 [Is there already a schedule for the Seraphis hardfork?](https://github.com/seraphis-migration/strategy/wiki/FAQ:-Is-there-already-a-schedule-for-the-Seraphis-hardfork%3F)
 
 [Will there be some kind of vote about introducing Seraphis and Jamtis or not?](https://github.com/seraphis-migration/strategy/wiki/FAQ:-Will-there-be-some-kind-of-vote-about-introducing-Seraphis-and-Jamtis-or-not%3F)
