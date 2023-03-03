@@ -2,4 +2,7 @@
 
 The wallet is special, as it's currently the only wallet beside the CLI wallet that supports Monero multisig, a fact that is hardly known and did not lead to much visible attention for the wallet.
 
-Recently it has become rather quiet around it.
+It's almost certainly not supported anymore. Somebody close to the company that built it recently stated on Telegram:
+
+> Exa Wallet isn't supported anymore and might not support recent Monero updates to not lose the money it's better to restore the account in any other wallet (like, Monerujo) with your passphrase and use it further
+
