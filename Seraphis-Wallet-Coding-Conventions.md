@@ -31,3 +31,7 @@ Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/1
 We continue the use of 4 blanks to indent code one level in the Seraphis library. Using only 2 blanks as used in many existing Monero C++ source files is considered not optimal, and neither are the 8 blanks per level used in the Linux source code.
 
 Described in [this issue](https://github.com/seraphis-migration/wallet3/issues/36), discussed and decided in [workgroup meeting \#2](https://github.com/monero-project/meta/issues/756)
+
+### Comment extensively
+
+@UkoeHB has commented his Seraphis library extensively; it's estimated that maybe every 4th or 5th line in the source is a comment line. While this may seem excessive, workgroup members mostly agreed in [workgroup meeting #19](https://github.com/monero-project/meta/issues/820) that this has merit for groundbreaking and fundamental code that the Monero devs will probably have to live with for many years to come, and that it makes sense to comment wallet code in a similar way.
