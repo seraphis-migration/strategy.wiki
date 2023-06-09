@@ -1,0 +1,1 @@
+The "logical" home page of this wiki with a link-friendly URL is [here](Seraphis-Wallet-Workgroup).
