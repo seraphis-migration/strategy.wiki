@@ -27,3 +27,5 @@ Current available info in this wiki:
 [Woodser's API Specification](Woodser's-API-Specification) Info about an alternative wallet API designed and implemented by @woodser
 
 [Accounts](Accounts) Info about an important feature of Monero and Monero wallets
+
+[Seraphis Documentation](Seraphis-Documentation) WIP attempt to create documentation for the Seraphis library 
