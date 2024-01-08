@@ -5,8 +5,8 @@
 ContextualEnoteRecords [¹](#fn1) are [EnoteRecords](https://github.com/seraphis-migration/strategy/wiki/EnoteRecords) with context about their origin and their spent status.  
 In the context of this documentation the term:
 - *ContextualEnoteRecord* refers to [all possible types](#all-contextualenoterecord-types)  
-            (Legacy/Sp)Contextual(Basic/Intermediate/"Full")EnoteRecordV1  
-            (Note: word "Full" is omitted)  
+    (Legacy/Sp)Contextual(Basic/Intermediate/"Full")EnoteRecordV1  
+    (Note: word "Full" is omitted)  
 - *Legacy* refers to pre-seraphis-fork (cryptonote/ringct)
 - *Sp* refers to post-seraphis-fork
 - *Basic* means the EnoteVariant in the EnoteRecord is identified as owned (Legacy: view-key scanned) or possibly owned (Sp: passed view-tag check)
@@ -18,9 +18,9 @@ In the context of this documentation the term:
 
 || Legacy | Sp |
 |-|-|-|
-|Basic|struct LegacyBasicEnoteRecord [²](#fn2)<br>struct LegacyEnoteOriginContext [¹](#fn1)|struct SpBasicEnoteRecordV1 [²](#fn2)<br>struct SpEnoteOriginContextV1 [¹](#fn1)|
-|Intermediate|struct LegacyIntermediateEnoteRecord [²](#fn2)<br>struct LegacyEnoteOriginContext [¹](#fn1)|struct SpIntermediateEnoteRecordV1 [²](#fn2)<br>struct SpEnoteOriginContextV1 [¹](#fn1)|
-|"Full"|struct LegacyEnoteRecord [²](#fn2)<br>struct LegacyEnoteOriginContext [¹](#fn1)<br>struct SpEnoteSpentContextV1 [¹](#fn1)|struct SpEnoteRecordV1 [²](#fn2)<br>struct SpEnoteOriginContextV1 [¹](#fn1)<br>struct SpEnoteSpentContextV1 [¹](#fn1)|
+|**Basic**|struct LegacyBasicEnoteRecord [²](#fn2)<br>struct LegacyEnoteOriginContext [¹](#fn1)|struct SpBasicEnoteRecordV1 [²](#fn2)<br>struct SpEnoteOriginContextV1 [¹](#fn1)|
+|**Intermediate**|struct LegacyIntermediateEnoteRecord [²](#fn2)<br>struct LegacyEnoteOriginContext [¹](#fn1)|struct SpIntermediateEnoteRecordV1 [²](#fn2)<br>struct SpEnoteOriginContextV1 [¹](#fn1)|
+|**"Full"**|struct LegacyEnoteRecord [²](#fn2)<br>struct LegacyEnoteOriginContext [¹](#fn1)<br>struct SpEnoteSpentContextV1 [¹](#fn1)|struct SpEnoteRecordV1 [²](#fn2)<br>struct SpEnoteOriginContextV1 [¹](#fn1)<br>struct SpEnoteSpentContextV1 [¹](#fn1)|
 
 <br>
 
@@ -56,9 +56,9 @@ In the context of this documentation the term:
 |-|||||
 | 3.1 | LegacyContextualBasicEnoteRecordV1 | process_chunk_full_legacy [³](#fn3) | update_with_new_record_legacy | std::unordered_map<rct::key, LegacyContextualEnoteRecordV1> |
 | 3.2 | LegacyContextualIntermediateEnoteRecordV1 | SpEnoteStore::add_record [⁴](#fn4) | | LegacyContextualEnoteRecordV1 in enote_store |
-|-|||||
-|-|||||
 | 3.3 | LegacyEnoteRecord | update_with_new_record_legacy [³](#fn3) | | std::unordered_map\<rct::key, LegacyContextualEnoteRecordV1\> |
+|-|||||
+|-|||||
 | 4.1 | tx details | try_find_sp_enotes_in_tx [³](#fn3) | | std::list\<SpContextualBasicEnoteRecordV1\> |
 |-|||||
 | 5.1 | SpContextualBasicEnoteRecordV1 | process_chunk_intermediate_sp [³](#fn3) | update_with_new_intermediate_record_sp | std::unordered_map\<rct::key, SpContextualIntermediateEnoteRecordV1\> |
@@ -67,7 +67,7 @@ In the context of this documentation the term:
 |-|||||
 | 6.1 | SpContextualBasicEnoteRecordV1 | process_chunk_sp_selfsend_pass<br>& process_chunk_full_sp [³](#fn3) | update_with_new_record_sp | std::unordered_map\<crypto::key_image, SpContextualEnoteRecordV1\> |
 | 6.2 | chunk_data.basic_records_per_tx | ChunkConsumerMockSp::<br>consume_onchain_chunk & consume_nonledger_chunk [⁵](#fn5) | | SpContextualEnoteRecordV1 in enote_store |
-| 6.3 | SpEnoteRecord | update_with_new_record_sp [³](#fn3) | | std::unordered_map\<crypto::key_image, SpContextualEnoteRecordV1\> |
+| 6.3 | SpEnoteRecordV1 | update_with_new_record_sp [³](#fn3) | | std::unordered_map\<crypto::key_image, SpContextualEnoteRecordV1\> |
 
 <br>
 
