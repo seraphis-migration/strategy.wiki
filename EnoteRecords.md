@@ -2,7 +2,7 @@
 
 ## General
 
-EnoteRecords [¹](#fn1) are records of Enotes owned by some wallet.  
+EnoteRecords [¹](#fn1) are records of [Enotes](https://github.com/seraphis-migration/strategy/wiki/Enotes) owned by some wallet.  
 In the context of this documentation the term:
 - *EnoteRecord* refers to [all possible types](#all-enoterecord-types)  
     (Legacy/Sp)(Basic/Intermediate/"Full")EnoteRecord(V1)  
