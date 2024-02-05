@@ -1,3 +1,33 @@
+# Loading keys
+
+```mermaid
+  flowchart TD
+
+  A[.spkeys exists?]
+  A -- Yes --> B[load seraphis wallet]
+  A -- No --> D[.keys exists?]
+  D -- Yes --> E[create .spkeys wallet from legacy wallet]
+  D -- No --> F[create new seraphis wallet] 
+```
+If both .keys and .spkeys exist, then seraphis wallet will be loaded 
+
+
+# Wallet tier 
+```mermaid
+  flowchart TD
+
+  A[k_m == 0 ?]
+  A -- Yes --> B[k_vb == 0 ?]
+  A -- No --> C[Master]
+  B -- Yes --> D[xk_ua == 0 ?]
+  B -- No --> E[ViewAll]
+  D -- Yes --> F[xk_fr == 0 ?]
+  D -- No --> G[ViewReceived]
+  F -- Yes --> H[AddrGen]
+  F -- No --> I[FindReceived]
+```
+
+
 # Initializing a wallet
 
 Three threads are launched:
