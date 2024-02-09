@@ -32,8 +32,7 @@ Three threads are launched:
     subgraph main_thread
       A[wallet3]-->B[init]
       B[init]-->C[run]
-      C[run]-->D[close
-      -terminates all threads]
+      C[run]-->D[close-terminates all threads]
     end
 
       subgraph console_handler_thread
