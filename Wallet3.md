@@ -1,4 +1,6 @@
-# Loading keys
+# Wallet3
+
+## Loading keys
 
 ```mermaid
   flowchart TD
@@ -9,26 +11,11 @@
   D -- Yes --> E[create .spkeys wallet from legacy wallet]
   D -- No --> F[create new seraphis wallet] 
 ```
-If both .keys and .spkeys exist, then seraphis wallet will be loaded 
 
+- If both .keys and .spkeys exist, then seraphis wallet will be loaded 
+- Legacy watchonly wallets cannot derive any seraphis keys.
 
-# Wallet tier 
-```mermaid
-  flowchart TD
-
-  A[k_m == 0 ?]
-  A -- Yes --> B[k_vb == 0 ?]
-  A -- No --> C[Master]
-  B -- Yes --> D[xk_ua == 0 ?]
-  B -- No --> E[ViewAll]
-  D -- Yes --> F[xk_fr == 0 ?]
-  D -- No --> G[ViewReceived]
-  F -- Yes --> H[AddrGen]
-  F -- No --> I[FindReceived]
-```
-
-
-# Initializing a wallet
+## Initializing a wallet
 
 Three threads are launched:
 
@@ -39,27 +26,24 @@ Three threads are launched:
 3) Idle thread 3: idle thread to update wallet if new info is available.
 
 
-
 ```mermaid
-
   graph TD
 
     subgraph main_thread
-      A["wallet3"]-->B["init"]
-      B["init"]-->C["run"]
-      C["run"]-->D["close
-      -terminates all threads"]
+      A[wallet3]-->B[init]
+      B[init]-->C[run]
+      C[run]-->D[close
+      -terminates all threads]
     end
 
       subgraph console_handler_thread
       direction LR
-      A["wallet3"] -.- H["creates terminal handle thread"]
+      A[wallet3] -.- H[creates terminal handle thread]
       end
       subgraph idle_thread
       direction LR
-      C["run"] -.- I["creates idle thread"]
+      C[run] -.- I[creates idle thread]
       end
-
 ```
 
 ### Main thread
@@ -82,10 +66,33 @@ Responsible for program flow.
 
 Responsible for processing commands in the console.
 
-
 ### Idle thread
 
 Responsible for background refreshing and locking wallet if inactive (when desired).
 
+## General usage of functions that depends on the keys
 
-back to [Documentation](https://github.com/seraphis-migration/strategy/wiki/Seraphis-Documentation)
+- encryption/decryption should be done in the `wallet3.cpp` instead of the `key_container.cpp`
+    - If you need to use the keys, first decrypt it, use the functions and then encrypt again.
+    - For example: use:
+    ```
+    m_key_container.encrypt(chacha_key)
+    code
+    m_key_container.decrypt(chacha_key)
+    ```
+    or
+    ```
+    SCOPED_WALLET_UNLOCK();
+    code
+    ```
+
+## TODO in wallet3.cpp
+
+- verify daemon connection (when we have one) to check network and others.
+- create logic to read arguments passed when starting wallet3.
+- create wallet cache .spcache file to save everything else than the keys.
+- functions for multisig?
+- misc functions - show address, change password, etc
+- check if m_encrypted == true after every command
+
+back to [Documentation](https://github.com/seraphis-migration/strategy/wiki/Seraphis-Documentation)  
